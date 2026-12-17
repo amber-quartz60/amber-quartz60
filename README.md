@@ -1,14 +1,22 @@
 # Hi, I'm ROCLE 👋
 
+![Status](https://img.shields.io/badge/Status-Learning%20AI%20Coding-3b82f6?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-AI%20%2B%20Serverless-8b5cf6?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Reno%2C%20Nevada-34d399?style=flat-square)
+
 > AI 编程学生 · 用 AI + Cloudflare / Vercel 搭建无服务器项目
 
 我是一名正在学习 AI 编程的学生，专注于借助 AI 编程工具配合 **Cloudflare**、**Vercel** 等无服务器平台，把想法快速做成可以访问、可以使用的线上项目。
 
 - 🌐 个人主页：https://amber-quartz60.github.io/
-- 📍 Reno, Nevada
 - 🚀 学习方向：AI 辅助编程 · Serverless · 前端基础
+- 📍 Reno, Nevada
 
-## 🛠 技能栈
+## 🧰 技能栈
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,cloudflare,vercel,githubactions&theme=dark" alt="Tech stack icons" />
+</p>
 
 | 方向 | 正在使用 / 学习 |
 | --- | --- |
@@ -16,7 +24,18 @@
 | Cloudflare | Pages、Workers 等边缘与无服务器服务 |
 | Vercel | 前端托管、自动部署与 Serverless Functions |
 | Web 基础 | HTML、CSS、JavaScript、响应式布局 |
-| 工具与协作 | Git、GitHub、GitHub Pages |
+| 工具与协作 | Git、GitHub、GitHub Actions、GitHub Pages |
+
+## 📊 GitHub 数据
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=amber-quartz60&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amber-quartz60&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=amber-quartz60&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ## 📌 项目
 
