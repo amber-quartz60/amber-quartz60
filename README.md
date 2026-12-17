@@ -39,6 +39,7 @@
 
 ## 📌 项目
 
+- **[GitHub 本周 Top 10 AI 工具](https://github.com/amber-quartz60/github-weekly-top-ai)** — 每周自动抓取 GitHub Trending 并筛选出 Top 10 AI 工具，Python 脚本 + GitHub Actions 定时更新
 - **[个人主页](https://amber-quartz60.github.io/)** — 纯 HTML / CSS 手写的个人主页，通过 GitHub Pages 部署（[源码](https://github.com/amber-quartz60/amber-quartz60.github.io)）
 - **[Hello 算法](https://github.com/amber-quartz60/-Hello-)** — 《Hello 算法》学习 Fork，配套练习数据结构与算法
 - **更多实验项目** — 基于 AI + Cloudflare / Vercel 的无服务器小项目正在陆续搭建中，欢迎关注
